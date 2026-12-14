@@ -1,4 +1,4 @@
-FROM golang:1.27.4-alpine3.24 as builder
+FROM golang:1.27.5-alpine3.24 as builder
 WORKDIR /go/src/app
 COPY . .
 RUN go build -o echoserver-tftp .
